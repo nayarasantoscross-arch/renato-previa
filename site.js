@@ -1,4 +1,4 @@
-(()=>{const W="",$=i=>document.getElementById(i),link=t=>"https://wa.me/"+W+"?text="+encodeURIComponent(t),dia=v=>v.split("-").reverse().join("/");
+(()=>{const W="5511920438686",$=i=>document.getElementById(i),link=t=>"https://wa.me/"+W+"?text="+encodeURIComponent(t),dia=v=>v.split("-").reverse().join("/");
 const f=$("f");if(f){const up=()=>{const x=new FormData(f),n=(x.get("n")||"").trim(),d=x.get("d"),r=f.querySelector("[name=d]:checked").nextElementSibling.textContent;
 let t="Olá, Renato! Vim pelo site"+(n?" e meu nome é "+n:"")+".\nPreciso de transporte para "+d+".";if(x.get("q"))t+="\nDia: "+dia(x.get("q"));if(x.get("h"))t+="\nHorário do voo ou compromisso: "+x.get("h");if(x.get("p"))t+="\nPassageiros: "+x.get("p");if(x.get("m"))t+="\nMalas: "+x.get("m");if(x.get("v"))t+="\nQuero combinar a volta também.";
 $("pn").textContent=n||"Você";$("pd").textContent=r;$("ms").textContent=t;$("env").href=link(t)};f.addEventListener("input",up);f.addEventListener("submit",e=>{e.preventDefault();$("env").click()});up()}
